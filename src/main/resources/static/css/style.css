@@ -1,0 +1,161 @@
+/* ============================
+   General Styles
+============================ */
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ============================
+   Container Cards
+============================ */
+.container {
+    background: #fff;
+    padding: 30px 35px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+/* ============================
+   Page Titles
+============================ */
+.page-title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 24px;
+}
+
+/* ============================
+   Input Fields
+============================ */
+.input-field {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* ============================
+   Buttons
+============================ */
+.btn-submit {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background: #667eea;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn-submit:hover {
+    background: #5a67d8;
+}
+
+/* ============================
+   Links
+============================ */
+.link-register,
+.link-login {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    text-decoration: none;
+    color: #667eea;
+    transition: color 0.3s ease;
+}
+
+.link-register:hover,
+.link-login:hover {
+    text-decoration: underline;
+    color: #5a67d8;
+}
+
+/* ============================
+   Messages
+============================ */
+.error {
+    color: red;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.success {
+    color: green;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* ============================
+   Home Page Styles
+============================ */
+.home-container {
+    width: 450px;
+    text-align: center;
+}
+
+.user-info {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.username {
+    font-weight: bold;
+}
+
+.role.user-role {
+    background: #f3f4f6;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+.content-authenticated,
+.content-admin {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+/* ============================
+   Forms
+============================ */
+.form-login,
+.form-register,
+.form-logout {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ============================
+   Responsive
+============================ */
+@media (max-width: 500px) {
+    .container, .home-container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .page-title {
+        font-size: 20px;
+    }
+
+    .btn-submit {
+        font-size: 14px;
+    }
+}

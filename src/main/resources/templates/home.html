@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+    <meta charset="UTF-8">
+    <title>home</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="container home-container">
+    <h1 class="page-title">Welcome 🎉</h1>
+    <p class="user-info">
+        Logged in as:
+        <b sec:authentication="name" class="username"></b>
+    </p>
+    <p class="role user-role">
+        Role:
+        <b sec:authentication="authorities"></b>
+    </p>
+
+    <hr/>
+
+    <div sec:authorize="isAuthenticated()" class="content-authenticated">
+        <p>You are successfully authenticated</p>
+    </div>
+
+    <div sec:authorize="hasRole('ADMIN')" class="content-admin">
+        <p>Admin Section</p>
+    </div>
+
+    <hr/>
+
+    <form th:action="@{/logout}" method="post" class="form-logout">
+        <button type="submit" class="btn-submit">Logout</button>
+    </form>
+</div>
+</body>
+</html>
